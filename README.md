@@ -8,7 +8,7 @@ Süleyman Demirel Üniversitesi **Elektrik-Elektronik Mühendisliği** 2. sını
 - **Elektronik & Donanım:** Devre prototipleme, lehimleme, dijital multimetre / osiloskop ölçümleri ve PCB tasarımı
 
 **Kullandığım Araçlar & Diller**
-- **Yazılım:** C/C++, Python, MATLAB, Arduino IDE, Linux / Bash
+- **Yazılım:** C/C++, MATLAB, Arduino IDE, Linux / Bash
 - **Tasarım & Simülasyon:** CST Studio Suite, AutoCAD, GNU Radio
 
 **İletişim**
