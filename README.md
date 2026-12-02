@@ -1,16 +1,16 @@
-## Hi there 👋
+### Merhaba, ben Arda Karataş
 
-<!--
-**Ardaakaratas/Ardaakaratas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Süleyman Demirel Üniversitesi **Elektrik-Elektronik Mühendisliği** 2. sınıf öğrencisiyim. Analog/sayısal elektronik, gömülü sistemler ve RF/anten tasarımı alanlarında bireysel ve akademik çalışmalar yürütüyorum.
 
-Here are some ideas to get you started:
+**Odaklandığım Alanlar**
+- **Gömülü Sistemler & Linux:** Arduino, ESP32, Raspberry Pi (Zero 2 W, Pi 5, Pico), SPI/I2C donanım entegrasyonu
+- **RF & Elektronik Harp:** TÜBİTAK 2209-A (UWB Anten Minyatürizasyonu) ve TEKNOFEST Elektronik Harp alt sistem araştırmaları
+- **Elektronik & Donanım:** Devre prototipleme, lehimleme, dijital multimetre / osiloskop ölçümleri ve PCB tasarımı
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Kullandığım Araçlar & Diller**
+- **Yazılım:** C/C++, Python, MATLAB, Arduino IDE, Linux / Bash
+- **Tasarım & Simülasyon:** CST Studio Suite, AutoCAD, GNU Radio
+
+**İletişim**
+- [LinkedIn](https://www.linkedin.com/in/ardakaratas-ee/)
+- ardaakaratas01@gmail.com
