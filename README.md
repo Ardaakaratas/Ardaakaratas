@@ -1,16 +1,17 @@
-### Merhaba, ben Arda Karataş
+### Hi, I'm Arda Karataş
 
-Süleyman Demirel Üniversitesi **Elektrik-Elektronik Mühendisliği** 2. sınıf öğrencisiyim. Analog/sayısal elektronik, gömülü sistemler ve RF/anten tasarımı alanlarında bireysel ve akademik çalışmalar yürütüyorum.
+I'm a 2nd-year **Electrical and Electronics Engineering** student at Süleyman Demirel University. I work on academic and personal projects in analog/digital electronics, embedded systems, and RF/antenna design.
 
-**Odaklandığım Alanlar**
-- **Gömülü Sistemler & Linux:** Arduino, ESP32, Raspberry Pi (Zero 2 W, Pi 5, Pico), SPI/I2C donanım entegrasyonu
-- **RF & Elektronik Harp:** TÜBİTAK 2209-A (UWB Anten Minyatürizasyonu) ve TEKNOFEST Elektronik Harp alt sistem araştırmaları
-- **Elektronik & Donanım:** Devre prototipleme, lehimleme, dijital multimetre / osiloskop ölçümleri
+**Focus Areas**
+- **Embedded Systems & Linux:** Arduino, ESP32, Raspberry Pi (Zero 2 W, Pi 5, Pico), SPI/I2C hardware integration
+- **RF & Electronic Warfare:** TÜBİTAK 2209-A (UWB Antenna Miniaturization) and TEKNOFEST Electronic Warfare subsystem research
+- **Electronics & Hardware:** Circuit prototyping, soldering, digital multimeter / oscilloscope measurements
 
-**Kullandığım Araçlar & Diller**
-- **Yazılım:** C/C++, MATLAB, Arduino IDE, Linux / Bash
-- **Tasarım & Simülasyon:** CST Studio Suite, AutoCAD, GNU Radio
+**Tools & Languages**
+- **Software:** C/C++, MATLAB, Arduino IDE, Linux / Bash
+- **Design & Simulation:** CST Studio Suite, AutoCAD, GNU Radio
 
-**İletişim**
+**Contact**
 - [LinkedIn](https://www.linkedin.com/in/ardakaratas-ee/)
 - ardaakaratas01@gmail.com
+
