@@ -4,7 +4,7 @@ I'm a 2nd-year **Electrical and Electronics Engineering** student at Süleyman D
 
 **Focus Areas**
 - **Embedded Systems & Linux:** Arduino, ESP32, Raspberry Pi (Zero 2 W, Pi 5, Pico), SPI/I2C hardware integration
-- **RF & Electronic Warfare:** TÜBİTAK 2209-A (UWB Antenna Miniaturization) and TEKNOFEST Electronic Warfare subsystem research
+- **RF & Electronic Warfare:** TÜBİTAK 2209-A (UWB Antenna Miniaturization) 
 - **Electronics & Hardware:** Circuit prototyping, soldering, digital multimeter / oscilloscope measurements
 
 **Tools & Languages**
