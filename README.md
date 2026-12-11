@@ -14,4 +14,5 @@ I'm a 2nd-year Electrical and Electronics Engineering student at Süleyman Demir
 **Contact**
 - [LinkedIn](https://www.linkedin.com/in/ardakaratas-ee/)
 - ardaakaratas01@gmail.com
+- https://solderlog.com
 
